@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Form</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="register-container">
+      <h2>Create an Account</h2>
+
+      <!-- 🔥 FIXED ACTION ROUTE -->
+      <form id="registerForm" action="/user/new_registration" method="POST" enctype="multipart/form-data">
+
+        <div class="form-control">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required />
+        </div>
+
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-control">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+
+        <div class="form-control">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" required />
+        </div>
+
+        <!-- 🔥 For multer file upload -->
+        <div class="form-control">
+          <label for="profileImage">Profile Image</label>
+          <input type="file" id="profileImage" name="profileImage" />
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+
+      </form>
+    </div>
+  </body>
+</html>
